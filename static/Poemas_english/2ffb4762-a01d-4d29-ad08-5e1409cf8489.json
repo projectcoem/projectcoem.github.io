@@ -1,0 +1,17 @@
+{
+  "metadata": {
+    "length": 291,
+    "words": 52,
+    "reading_time_min": 0.26
+  },
+  "text": "“Boy, light the lamp!” “It is still day! Why\nwaste oil? Do not close the windows!\nThe sun sets here behind the houses or the hills,\nand night is still half an hour away...”\n“Be quiet and obey! I am waiting for my beloved...”\nO lamp, herald of the night, comfort me!",
+  "translation": {
+    "source_sha256": "2b7ac7f60d43318e988ffd3c1e1c25c3107a9a0b74ad452186e6efc1c5d18f9c",
+    "source_language": "es",
+    "target_language": "en",
+    "status": "translated",
+    "translator": "Codex literary translation",
+    "title": "Elegies (14)",
+    "editorial_note": "Direct translation; no separate editorial review was conducted.\n\nImported as a translation without separate editorial review."
+  }
+}
